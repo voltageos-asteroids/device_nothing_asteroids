@@ -152,8 +152,11 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.camera.full.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.full.xml \
     frameworks/native/data/etc/android.hardware.camera.raw.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.raw.xml
 
-# Nothing Camera
+# Nothing Camera (optional, from a private vendor repo; official public
+# builds fall back to the AOSP camera when it is not synced)
+ifneq ($(wildcard vendor/nothing/camera/nothing-camera.mk),)
 $(call inherit-product, vendor/nothing/camera/nothing-camera.mk)
+endif
 
 # Display
 PRODUCT_PACKAGES += \
