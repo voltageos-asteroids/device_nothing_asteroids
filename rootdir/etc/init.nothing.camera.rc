@@ -1,3 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 # Nothing Camera writes ro.product.brand_device_name into EXIF and watermarks, an empty
 # value crashes its EXIF writer. Stock sets it from Nothing's vendor props. One build
 # serves both variants here, so pick the name from the bootloader's pbid.
