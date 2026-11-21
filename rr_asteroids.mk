@@ -11,10 +11,14 @@ TARGET_HAS_UDFPS := true
 WITH_DUCK_RKP := true
 RR_MAINTAINER := Aniket
 
+# envsetup accepts rr_* . Set the codename here as well so the version
+# string is asteroids even if lunch was not used.
+LINEAGE_BUILD := asteroids
+
 # Inherit from common lineage configuration
 $(call inherit-product, vendor/rr/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_asteroids
+PRODUCT_NAME := rr_asteroids
 PRODUCT_DEVICE := asteroids
 PRODUCT_MANUFACTURER := Nothing
 PRODUCT_BRAND := Nothing
