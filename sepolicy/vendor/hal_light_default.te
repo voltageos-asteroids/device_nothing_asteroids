@@ -1,0 +1,6 @@
+# Device colour, tells the LED driver if the unit is black or white
+allow hal_light_default mnt_vendor_file:dir search;
+allow hal_light_default mnt_vendor_file:file { open read };
+
+# Glyph effects
+allow hal_light_default led_device:chr_file { ioctl map open read write };

@@ -2,3 +2,6 @@ type aac_richtap_dev_device, dev_type;
 
 # Fingerprint
 type fingerprint_device, dev_type;
+
+# Glyph
+type led_device, dev_type;
