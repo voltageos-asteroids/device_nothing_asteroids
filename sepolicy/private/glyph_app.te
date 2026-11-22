@@ -17,11 +17,15 @@ allow glyph_app {
   hint_service
   media_session_service
   netstats_service
+  protolog_configuration_service
+  sensitive_content_protection_service
   sensorservice_service
   surfaceflinger_service
+  uimode_service
   vendor_perf_service
   vibrator_manager_service
   virtual_device_native_service
+  voiceinteraction_service
 }:service_manager find;
 
 allow glyph_app system_app_data_file:dir create_dir_perms;
