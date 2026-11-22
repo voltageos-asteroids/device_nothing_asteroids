@@ -33,3 +33,6 @@ allow glyph_app system_app_data_file:{
 allow glyph_app sysfs_leds:dir search;
 
 allow glyph_app thermal_service:service_manager find;
+
+# The colour file sits in persist, which platform domains may not enter
+dontaudit glyph_app mnt_vendor_file:dir search;
