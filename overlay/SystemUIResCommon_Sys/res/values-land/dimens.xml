@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- The padding on the top of the statusbar. The camera cutout is on the side in
+         landscape and the bar is only as tall as its default height there, so the
+         content must not be pushed down like it is in portrait. -->
+    <dimen name="status_bar_padding_top">0px</dimen>
+</resources>
