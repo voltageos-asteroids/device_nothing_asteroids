@@ -465,13 +465,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/bin/init.qcom.post_boot.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qcom.post_boot.sh \
     $(LOCAL_PATH)/rootdir/bin/init.qcom.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qcom.sh
 
-# Duck RKP
-ifeq ($(WITH_DUCK_RKP),true)
-PRODUCT_PACKAGES += \
-    init.rr-rkp-v1.rc \
-    rr-rkp-v1
-endif
-
 # Vendor service manager
 PRODUCT_PACKAGES += \
     vndservicemanager
