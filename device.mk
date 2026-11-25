@@ -296,7 +296,6 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     FrameworksResTarget_Vendor \
-    LineageSettingsProviderResCommon \
     SecureElementResTarget_Vendor \
     SettingsProviderResCommon \
     SettingsProviderResPro \

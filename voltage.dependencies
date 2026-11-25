@@ -1,0 +1,41 @@
+[
+  {
+    "remote": "github",
+    "repository": "voltageos-asteroids/hardware_nothing",
+    "target_path": "hardware/nothing",
+    "branch": "17"
+  },
+  {
+    "remote": "github",
+    "repository": "voltageos-asteroids/kernel_nothing_sm7635",
+    "target_path": "kernel/nothing/sm7635",
+    "branch": "17",
+    "clone-depth": "1"
+  },
+  {
+    "remote": "github",
+    "repository": "voltageos-asteroids/kernel_nothing_sm7635-devicetrees",
+    "target_path": "kernel/nothing/sm7635-devicetrees",
+    "branch": "17",
+    "clone-depth": "1"
+  },
+  {
+    "remote": "github",
+    "repository": "voltageos-asteroids/kernel_nothing_sm7635-modules",
+    "target_path": "kernel/nothing/sm7635-modules",
+    "branch": "17",
+    "clone-depth": "1"
+  },
+  {
+    "remote": "github",
+    "repository": "voltageos-asteroids/vendor_nothing_asteroids",
+    "target_path": "vendor/nothing/asteroids",
+    "branch": "17"
+  },
+  {
+    "remote": "github",
+    "repository": "voltageos-asteroids/vendor_nothing_camera",
+    "target_path": "vendor/nothing/camera",
+    "branch": "17"
+  }
+]
